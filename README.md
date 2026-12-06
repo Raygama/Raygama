@@ -59,6 +59,6 @@ AI Engineer at **PT Sigma Cipta Utama (Pertamina Group)** and Summa Cum Laude In
 ---
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=raygama&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Raygama's GitHub stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raygama&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="175em" src="https://streak-stats.demolab.com/?user=raygama&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=raygama&theme=tokyonight" alt="Repos per Language" />
 </div>
